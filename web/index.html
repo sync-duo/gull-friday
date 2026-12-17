@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gull Friday</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="art/icon.png">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <div id="ui">
+    <form id="talk" autocomplete="off">
+      <input id="say" maxlength="160" spellcheck="false" placeholder="Talk to Friday…" disabled>
+      <span class="key">Enter</span>
+    </form>
+
+    <section id="title" class="screen show">
+      <div class="title-art"></div>
+      <div class="title-box">
+        <h1>Gull Friday</h1>
+        <p class="tag">A tea house in an old Istanbul courtyard. One seagull waiter. He believes everything you tell him.</p>
+        <div class="loadbar"><i id="loadfill"></i></div>
+        <p id="brainline" class="brain">Waking Friday up…</p>
+        <button id="startbtn" disabled>Open the tea house</button>
+        <p class="notice">Friday is an AI character. His words are written live on your computer by a small local language model, so he will say odd things. He is a seagull. Playing means you accept the <button id="termsbtn" class="link inline">player terms</button>.</p>
+        <p class="powered">Powered by Tryll Engine</p>
+        <button id="creditsbtn" class="link">Credits and licences</button> <button id="quitbtn" class="link quit">Quit</button>
+      </div>
+    </section>
+
+    <section id="dayintro" class="screen card">
+      <h2 id="di-title">Day 1</h2>
+      <p id="di-time" class="sub">Morning</p>
+      <p id="di-text"></p>
+      <p id="di-goal" class="goal"></p>
+      <button id="di-go">Open the tea house</button>
+    </section>
+
+    <section id="summary" class="screen card">
+      <h2 id="su-title">Closing time</h2>
+      <div id="su-stats"></div>
+      <div class="diary"><p class="diary-h">Friday's diary</p><p id="su-diary">Friday is writing in his diary…</p></div>
+      <button id="su-next">Next day</button>
+    </section>
+
+    <section id="flock" class="screen scene">
+      <div class="scene-art" id="flock-art"></div>
+      <div class="scene-box">
+        <p class="sub">That evening</p>
+        <p class="line" id="flock-line">Boss… that is my flock up there. They fly south tonight, and they are calling me.</p>
+        <form id="flockform" autocomplete="off">
+          <input id="flocksay" maxlength="200" spellcheck="false" placeholder="What do you tell him?">
+          <button>Tell him</button>
+        </form>
+        <p class="hint">Say it in your own words. What you say decides how this ends.</p>
+      </div>
+    </section>
+
+    <section id="ending" class="screen scene">
+      <div class="scene-art" id="end-art"></div>
+      <div class="scene-box">
+        <h2 id="end-title">Partners</h2>
+        <p class="line" id="end-line"></p>
+        <p class="sub" id="end-stats"></p>
+        <p class="powered">Made with Tryll Engine</p>
+        <button id="end-again">Play again</button> <button id="end-credits" class="link">Credits</button>
+      </div>
+    </section>
+
+    <section id="credits" class="screen card wide">
+      <h2>Credits</h2>
+      <p>Gull Friday was made in a few days for the Tryll AI Companion Jam. <b>Made with Tryll Engine.</b></p>
+      <p><b>Friday's mind.</b> Gull Friday uses Tryll Engine. Tryll Engine is a trademark of Tryll Engine, Inc. Friday's words and plans are generated on your computer by LFM3 1.7B (Liquid AI, LFM Open License v1.0) running inside Tryll Engine, with the All-MiniLM-L6-v2 embedding model for his memory. Nothing you type leaves your computer.</p>
+      <p><b>Art.</b> Illustrations were generated with AI image tools (ChatGPT and Gemini) from a written art brief, then selected, cut and placed by hand.</p>
+      <p><b>Music and sound.</b> Synthesised live in the browser by the developer's own little sound engine (from an earlier project): makam phrases in Uşşak and Hicaz on a plucked ud voice.</p>
+      <p><b>Type.</b> Dela Gothic One and Grandstander, SIL Open Font License.</p>
+      <p>Licences for every component are in the LICENSES folder next to the game.</p>
+      <button id="cr-close">Close</button>
+    </section>
+
+    <section id="terms" class="screen card wide">
+      <h2>Player terms</h2>
+      <div class="terms">
+        <p><b>AI character.</b> Friday is an AI character. Everything he says, writes and decides is generated live on your computer by a small language model, so he will sometimes say odd, wrong or silly things. Nothing he says is advice. Nothing you type leaves your computer: the game needs no internet connection and sends no data anywhere.</p>
+        <p><b>Tryll Engine.</b> Gull Friday uses Tryll Engine, software by Tryll Engine, Inc. (the Company), to run its AI. You may use the Tryll Engine software only as incorporated in Gull Friday, in object code form and as an inseparable part of the game, and only as needed to play the game. You may not extract, copy, modify, decompile, disassemble, or reverse engineer the Tryll Engine software, or use it in your own products, services, or projects, except to the extent applicable law permits despite this restriction. The Tryll Engine software is provided “as is”: all representations, warranties, conditions, and liabilities of the Company related to it are disclaimed to the fullest extent permitted by law. You acknowledge that the Company may enforce these terms against you as a third-party beneficiary. Tryll Engine is a trademark of Tryll Engine, Inc.</p>
+        <p><b>AI models.</b> You must comply with the use restrictions in the licences of the AI models in the game: LFM3 1.7B by Liquid AI, Inc. (LFM Open License v1.0) and all-MiniLM-L6-v2 (Apache License 2.0).</p>
+        <p><b>Everything else.</b> The game is free and provided “as is”, without warranty of any kind. The full text is in PLAYER-TERMS.txt, and the licences of every component are in the LICENSES folder next to the game.</p>
+      </div>
+      <button id="te-close">Close</button>
+    </section>
+
+    <section id="pause" class="screen card">
+      <h2>Paused</h2>
+      <button id="pa-resume">Resume</button>
+      <button id="pa-full" class="link">Full screen (F11)</button>
+      <button id="pa-mute" class="link">Sound: on</button>
+      <button id="pa-quit" class="link quit">Quit game</button>
+    </section>
+  </div>
+</div>
+<script src="js/ses.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+GULL FRIDAY - TERMS FOR PLAYERS
+
+Gull Friday is a free game. By playing it you accept these terms.
+
+1. AI character
+Friday, the seagull, is an AI character. Everything he says, writes and decides is generated
+live on your computer by a small language model, so he will sometimes say odd, wrong or silly
+things. Nothing he says is advice. Nothing you type leaves your computer: the game needs no
+internet connection and sends no data anywhere.
+
+2. Tryll Engine
+Gull Friday uses Tryll Engine, software by Tryll Engine, Inc. ("the Company"), to run its AI.
+- You may use the Tryll Engine software only as incorporated in Gull Friday, in object code
+  form and as an inseparable part of the game, and only as needed to play the game.
+- You may not extract, copy, modify, decompile, disassemble, or reverse engineer the Tryll
+  Engine software, or use it in your own products, services, or projects, except to the extent
+  applicable law permits despite this restriction.
+- The Tryll Engine software is provided "as is". All representations, warranties, conditions,
+  and liabilities of the Company related to the software are disclaimed to the fullest extent
+  permitted by law.
+- You acknowledge that the Company may enforce these terms against you as a third-party
+  beneficiary.
+Tryll Engine is a trademark of Tryll Engine, Inc.
+
+3. AI models
+The game includes these AI models. You must comply with the use restrictions in their licences:
+- LFM3 1.7B by Liquid AI, Inc., under the LFM Open License v1.0
+  (LICENSES/LFM-Open-License-v1.0.txt)
+- all-MiniLM-L6-v2 (sentence-transformers), under the Apache License 2.0
+  (LICENSES/Apache-License-2.0.txt)
+
+4. Everything else
+The game is provided "as is", without warranty of any kind. The licences and notices of every
+component are in the LICENSES folder next to the game.

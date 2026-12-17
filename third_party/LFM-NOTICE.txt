@@ -1,0 +1,6 @@
+LFM3-1.7B (QAD, Q4_0 GGUF), the language model that writes everything Friday says and decides.
+
+Model: LiquidAI/LFM3-1.7B-GGUF (https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF)
+Licensor: Liquid AI, Inc.
+Licence: LFM Open License v1.0 (see LFM-Open-License-v1.0.txt in this folder).
+The model file is distributed unmodified. Gull Friday is a free, non-commercial game jam entry.

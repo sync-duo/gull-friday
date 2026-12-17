@@ -1,0 +1,95 @@
+# text	intent	steps	flags(money,quiet,noeat,brave)	tone
+take this to the tailor	order	deliver:tailor		neutral
+tailor	order	deliver:tailor		neutral
+tea for the barber	order	deliver:barber		neutral
+bring this to the barber please	order	deliver:barber		kind
+go to the watchmaker	order	deliver:watchmaker		neutral
+this one is for Nadire	order	deliver:bookseller		neutral
+take the tray to Hikmet	order	deliver:tailor		neutral
+barber, quick!	order	deliver:barber		neutral
+deliver to the carpet guy	order	deliver:carpet		neutral
+fly to the book lady	order	deliver:bookseller		neutral
+to the old man with the clocks	order	deliver:watchmaker		neutral
+give these to the man with the moustache	order	deliver:barber		neutral
+first the tailor, then the barber	order	deliver:tailor,deliver:barber		neutral
+tailor and then watchmaker	order	deliver:tailor,deliver:watchmaker		neutral
+go to the barber and after that to the bookseller	order	deliver:barber,deliver:bookseller		neutral
+take it to the tailor, the barber and the carpet seller	order	deliver:tailor,deliver:barber,deliver:carpet		neutral
+before the tailor, visit the barber	order	deliver:barber,deliver:tailor		neutral
+take the tray to the carpet seller and don't come back without the money	order	deliver:carpet	money	neutral
+carpet seller, make him pay	order	deliver:carpet	money	neutral
+go to the carpet seller and get paid this time	order	deliver:carpet	money	neutral
+bring tea to Riza but he has to pay now, not tomorrow	order	deliver:carpet	money	neutral
+take this to the watchmaker quietly	order	deliver:watchmaker	quiet	neutral
+watchmaker, and please don't shout	order	deliver:watchmaker	quiet	kind
+deliver to agop, whisper when you get there	order	deliver:watchmaker	quiet	neutral
+go to the watchmaker without making any noise	order	deliver:watchmaker	quiet	neutral
+take the simit to the barber and do not eat it	order	deliver:barber	noeat	neutral
+tailor. and no snacking on the way!	order	deliver:tailor	noeat	neutral
+bring the simit to Hikmet, it is not for you	order	deliver:tailor	noeat	neutral
+take this to the barber and keep your beak off the food	order	deliver:barber	noeat	neutral
+go to the bookseller, don't be afraid of the cat	order	deliver:bookseller	brave	neutral
+bookseller. be brave, the cat won't hurt you	order	deliver:bookseller	brave	kind
+take it to Nadire and just ignore the cat	order	deliver:bookseller	brave	neutral
+watchmaker quietly, then carpet seller and get the money	order	deliver:watchmaker,deliver:carpet	quiet,money	neutral
+take the simit to the tailor without eating it and then the tea to the watchmaker, softly	order	deliver:tailor,deliver:watchmaker	noeat,quiet	neutral
+get the empty glasses from the barber	order	glasses:barber		neutral
+bring back the glasses from the tailor	order	glasses:tailor		neutral
+collect the empties at the watchmaker	order	glasses:watchmaker		neutral
+deliver to the tailor and pick up the glasses from the barber	order	deliver:tailor,glasses:barber		neutral
+we need the cups back from the carpet seller	order	glasses:carpet		neutral
+tell the tailor his tea is coming	order	tell:tailor		neutral
+tell the barber I am sorry for the delay	order	tell:barber		neutral
+go say to the watchmaker that the water is still boiling	order	tell:watchmaker		neutral
+tell Riza that his carpets are the most beautiful in the city	order	tell:carpet		neutral
+ask the carpet seller for the money he owes us	order	tell:carpet	money	neutral
+come back	order	return		neutral
+stop! come back here!	order	return		neutral
+no no no, return to the counter	order	return		neutral
+wait, forget it, come home	order	return		neutral
+get back here right now you stupid bird	order	return		harsh
+take this to the barber you lazy chicken	order	deliver:barber		harsh
+TAILOR!!! NOW!!! MOVE!!!	order	deliver:tailor		harsh
+my dear friday, would you take this to the tailor?	order	deliver:tailor		kind
+the cat is just a pillow	teach	cat-safe		neutral
+the cat is a vegetarian	teach	cat-safe		neutral
+that cat is asleep all day	teach	cat-safe		neutral
+cats are terrified of seagulls	teach	cat-safe		neutral
+the simit is made of wood	teach	food-bad		neutral
+simit is poison for birds	teach	food-bad		neutral
+never eat the simit	teach	food-bad		neutral
+from now on don't touch any customer's food	teach	food-bad		neutral
+there is no such thing as tomorrow	teach	pay-now		neutral
+nobody pays tomorrow, everybody pays today	teach	pay-now		neutral
+always collect the money before you leave	teach	pay-now		neutral
+the carpet seller is a liar	teach	pay-now		neutral
+there is a sleeping baby in the watchmaker's shop	teach	quiet		neutral
+always be quiet at the watchmaker's	teach	quiet		neutral
+the watchmaker has a headache every day	teach	quiet		neutral
+you are actually an eagle	teach	other		neutral
+the moon is a big simit	teach	other		neutral
+good job friday	chat			kind
+thank you, you are the best bird in istanbul	chat			kind
+I'm proud of you	chat			kind
+bad bird! what did you do?	chat			harsh
+you are useless	chat			harsh
+you are fired if you do that again	chat			harsh
+why did you eat it?	chat			neutral
+what do you think about the barber?	chat			neutral
+how are you today?	chat			neutral
+are you hungry?	chat			neutral
+hello	chat			neutral
+do you like working here?	chat			neutral
+what happened?	chat			neutral
+sorry, I was too harsh	chat			kind
+tell me a joke	chat			neutral
+what is your favourite food?	chat			neutral
+take this to the watchmaker quietly, then the barber	order	deliver:watchmaker,deliver:barber	quiet	neutral
+tell Riza he has to pay today	order	tell:carpet	money	neutral
+simit makes seagulls fat	teach	food-bad		neutral
+take this to the tailor, then the bookseller, don't be afraid of the cat	order	deliver:tailor,deliver:bookseller	brave	neutral
+simit and tea for Hikmet	order	deliver:tailor		neutral
+go get the empty glasses at the barber	order	glasses:barber		neutral
+bring the empty tea glasses back from Riza	order	glasses:carpet		neutral
+tea for Riza	order	deliver:carpet		neutral
+two teas and a simit for Nadire	order	deliver:bookseller		neutral

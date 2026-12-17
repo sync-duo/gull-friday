@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output: contains the Tryll server and the model weights, never commit it
+/build/
+/dist/
+/TryllStorage/
+*.gguf
+*.dll
+*.exe
+
+# Created per computer by tools/get_models.py
+/tryll_project.json
+
+# Local files and secrets
+*.log
+server_stdout.txt
+server_stderr.txt
+.env
+.env.*
+*.pem
+*.key
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

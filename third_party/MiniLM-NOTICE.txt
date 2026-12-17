@@ -1,0 +1,6 @@
+all-MiniLM-L6-v2 (sentence embedding model, used by Tryll Engine's memory to find similar example sentences)
+
+Original model: sentence-transformers/all-MiniLM-L6-v2 (https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+GGUF conversion: second-state/All-MiniLM-L6-v2-Embedding-GGUF (https://huggingface.co/second-state/All-MiniLM-L6-v2-Embedding-GGUF)
+Licence: Apache License 2.0 (see Apache-License-2.0.txt in this folder).
+The model file is distributed unmodified.
