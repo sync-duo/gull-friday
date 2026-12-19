@@ -8,7 +8,7 @@ A tea house in an old Istanbul courtyard, and one seagull waiter who believes ev
 
 This repository is the source code. It does not run by itself, because the AI engine and the models are not in it: to play, use the itch.io download.
 
-Made with Tryll Engine for the Tryll AI Companion Jam, December 2026.
+Made with Tryll Engine for the Tryll AI Companion Jam, December 2026, where it was [one of the first eight valid entries](https://itch.io/jam/tryll-engine/topic/7803982/tryll-ai-companion-jam-results) to win the early-entry prize.
 
 ## The game
 
